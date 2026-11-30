@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "nemurirea",
   "name": "NEMURIREA — Vârsta care ne scrie destinul biologic",
-  "version": "2.2.3",
-  "updated": "2026-11-22",
+  "version": "2.2.4",
+  "updated": "2026-11-30",
   "description": "Zece mii de ani am visat la o viață fără sfârșit. Acum avem ceasurile biologice care ne arată cât de repede îmbătrânim cu adevărat — și fereastra exactă în care se decide totul. Un eseu din seria Nemurirea, Atlantykron 2026.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "nemurirea.tema",
     "nemurirea.verif"
   ],
-  "sizeBytes": 851425,
-  "sha256": "d0ad5c492e84d6f795719b08037e9d89393007bb5cf67db1b16a89e347cc63f9",
+  "sizeBytes": 873305,
+  "sha256": "3dda365acce8e1947cbbd3168de93880395514352dad9b25ecceea8a9d187544",
   "csp": {
     "present": true,
     "directives": {
@@ -70,7 +70,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
