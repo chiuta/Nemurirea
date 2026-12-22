@@ -16,13 +16,13 @@
     "nemurirea.tema",
     "nemurirea.verif"
   ],
-  "sizeBytes": 905310,
-  "sha256": "f6cea75ae46d8fa434e67ee577795ab1fc0f0eb97e04c5e1c05222ff4986062b",
+  "sizeBytes": 907748,
+  "sha256": "c5723a58628253e1f0ece1ea7e4925db9a35812344236233bad7ee839d43b356",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "'none'",
