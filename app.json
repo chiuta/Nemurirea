@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "nemurirea",
   "name": "NEMURIREA — Vârsta care ne scrie destinul biologic",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "De la Ghilgameș la ceasurile proteomice: povestea reală a căutării nemuririi, spusă prin știința longevității. Eseu din seria Nemurirea, Atlantykron 2026.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "nemurirea.tema",
     "nemurirea.verif"
   ],
-  "sizeBytes": 914063,
-  "sha256": "97a8a67fa75f534598ab88a06e3a23f28fdb13d2e314e497cdbcea91fac330b3",
+  "sizeBytes": 914742,
+  "sha256": "312f326863aee8dcc6018088842bcec91995d98e9185af8cfed2f88e5032c581",
   "csp": {
     "present": true,
     "directives": {
